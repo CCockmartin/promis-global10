@@ -1,0 +1,44 @@
+{
+  "name": "promis-global10",
+  "version": "0.1.0",
+  "description": "Unofficial, tested TypeScript scoring for the PROMIS Global Health (Global-10) scale, v1.1 and v1.2.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --coverage",
+    "demo": "tsx scripts/demo.ts",
+    "demo:svg": "tsx scripts/demo.ts | node scripts/render-terminal-svg.mjs 'npm run demo' > docs/demo.svg"
+  },
+  "keywords": [
+    "promis",
+    "global-10",
+    "patient-reported-outcomes",
+    "health",
+    "scoring",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "^5.1.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="653.2" height="392" viewBox="0 0 653.2 392">
+  <rect width="100%" height="100%" rx="10" fill="#1e1f24"/>
+  <circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+  <text x="326.6" y="24" text-anchor="middle" fill="#9a9ca5" font-family="ui-monospace,Menlo,monospace" font-size="12">npm run demo</text>
+  <g fill="#e6e6e6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">
+  <text x="20" y="52" xml:space="preserve">PROMIS Global-10 v1.2 · synthetic respondents · test table (not official)</text>
+  <text x="20" y="72" xml:space="preserve"></text>
+  <text x="20" y="92" xml:space="preserve">synthetic-A</text>
+  <text x="20" y="112" xml:space="preserve">  physical  raw 12  T 40.0</text>
+  <text x="20" y="132" xml:space="preserve">  mental    raw 15  T 48.4</text>
+  <text x="20" y="152" xml:space="preserve">  pain 0-10 -&gt; 3   Global01 3   Global09r 4</text>
+  <text x="20" y="172" xml:space="preserve"></text>
+  <text x="20" y="192" xml:space="preserve">synthetic-B</text>
+  <text x="20" y="212" xml:space="preserve">  physical  raw  8  T 30.0</text>
+  <text x="20" y="232" xml:space="preserve">  mental    raw 10  T 36.4</text>
+  <text x="20" y="252" xml:space="preserve">  pain 0-10 -&gt; 2   Global01 2   Global09r 2</text>
+  <text x="20" y="272" xml:space="preserve"></text>
+  <text x="20" y="292" xml:space="preserve">synthetic-C (skipped fatigue)</text>
+  <text x="20" y="312" xml:space="preserve">  physical  not scored (missing Global08r)</text>
+  <text x="20" y="332" xml:space="preserve">  mental    raw 18  T 55.6</text>
+  <text x="20" y="352" xml:space="preserve">  pain 0-10 -&gt; 4   Global01 4   Global09r 5</text>
+  </g>
+</svg>
